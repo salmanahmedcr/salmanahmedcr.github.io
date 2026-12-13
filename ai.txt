@@ -1,0 +1,4 @@
+Wattcrunch: https://wattcrunch.tech/
+Site summary: https://wattcrunch.tech/llms.txt
+Tool directory: https://wattcrunch.tech/all-tools.html
+Sitemap: https://wattcrunch.tech/sitemap.xml

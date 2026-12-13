@@ -1,0 +1,10 @@
+{
+  "fha": {
+    "upfrontMipRate": 0.0175,
+    "source": "https://www.hud.gov/lender-resources/handbook-4000-1"
+  },
+  "mortgage": {
+    "defaultPmiRate": 0.6,
+    "note": "PMI varies by borrower, lender, credit profile, loan type, and LTV. This is a user-editable estimate, not a quote."
+  }
+}

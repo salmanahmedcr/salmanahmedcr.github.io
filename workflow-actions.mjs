@@ -1,0 +1,5 @@
+export function mountNextSteps(container,blob,name,slug){
+ container.querySelector('.next-step-actions')?.remove();const row=document.createElement('div');row.className='next-step-actions tool-actions';
+ const routes=blob.type==='application/pdf'?[['OCR','pdf-ocr'],['Extract text','pdf-to-markdown'],['Review tables','pdf-table-extractor'],['Compress PDF','pdf-compress']]:blob.type.startsWith('image/')?[['Resize','image-resize'],['Compress','image-compress'],['Convert to WebP','png-to-webp']]:[];
+ for(const [label,route]of routes){if(route===slug)continue;const b=document.createElement('button');b.type='button';b.className='button secondary';b.textContent=label;b.onclick=async()=>{b.disabled=true;try{const {storeFile}=await import('./workflow-store.mjs');const key=await storeFile(blob,name);location.href=`/tools/${route}.html#workflow=${key}`;}catch(error){b.disabled=false;const p=document.createElement('p');p.setAttribute('role','status');p.textContent=error.message;row.append(p);}};row.append(b);}container.append(row);
+}

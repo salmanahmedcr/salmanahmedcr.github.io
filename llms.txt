@@ -1,0 +1,21 @@
+# Wattcrunch
+
+> Free online converters, calculators and utilities. No account is required to use tools.
+
+## Tools
+- [All 278 tools](https://wattcrunch.tech/all-tools.html): Complete static directory, grouped by category.
+- [Image tools](https://wattcrunch.tech/image-tools.html)
+- [PDF tools](https://wattcrunch.tech/pdf-tools.html)
+- [Calculators](https://wattcrunch.tech/calculators.html)
+- [Developer tools](https://wattcrunch.tech/developer-tools.html)
+- [Fun tools](https://wattcrunch.tech/fun-tools.html)
+
+## Limitations and privacy
+Some tools process locally; others require server uploads. Check the individual tool before using sensitive files. Financial, health and construction results are estimates, not professional advice. Compression may change visual quality. File-size limits and supported formats vary by tool.
+
+## Information
+- [About](https://wattcrunch.tech/about.html)
+- [Privacy](https://wattcrunch.tech/privacy.html)
+- [Sitemap](https://wattcrunch.tech/sitemap.xml)
+
+This factual directory does not guarantee indexing, rankings or AI citations.

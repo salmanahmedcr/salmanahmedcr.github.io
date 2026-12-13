@@ -1,0 +1,4 @@
+{
+  "release": "2026-10-11-formatnest-tool-quality-redesign",
+  "features": ["purpose-built workspaces", "parser-backed code tools", "real XLSX exports", "local PDF optimization and text extraction", "business calculators", "task-specific content"]
+}

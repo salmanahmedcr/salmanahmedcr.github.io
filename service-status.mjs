@@ -1,0 +1,5 @@
+const status=document.querySelector('[data-api-status]');
+document.querySelector('[data-check-api]')?.addEventListener('click',async event=>{
+ event.target.disabled=true;status.textContent='Checking API reachability and readiness...';
+ try{const health=await fetch('https://api.wattcrunch.tech/health',{signal:AbortSignal.timeout(8000)});if(!health.ok)throw new Error('API health check failed.');const ready=await fetch('https://api.wattcrunch.tech/ready',{signal:AbortSignal.timeout(8000)});const data=await ready.json().catch(()=>({}));status.textContent=data.backend==='formatnest-node'?(data.ready?'Conversion backend reports ready. Individual conversions still require validation.':'Backend reachable but required engines or storage are unavailable.'):'API is reachable, but it does not expose this release\'s readiness contract. Backend deployment remains unverified.';}catch{status.textContent='Could not verify the API. Your connection or API CORS settings may block the check. Local tools remain available.';}finally{event.target.disabled=false;}
+});

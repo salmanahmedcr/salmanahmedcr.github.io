@@ -1,0 +1,11 @@
+/* Keep zero-width Auto Ads placeholders from centering a full-size iframe
+   outside the page. Do not resize, clip or hide the ad creative. */
+.google-auto-placed > ins.adsbygoogle:is([style^="width: 0px;"], [style*="; width: 0px;"]) {
+  display: flex !important;
+  justify-content: center;
+  margin-inline: auto !important;
+}
+
+.google-auto-placed > ins.adsbygoogle:is([style^="width: 0px;"], [style*="; width: 0px;"]) > [id^="aswift_"][id$="_host"] {
+  flex: 0 0 auto;
+}

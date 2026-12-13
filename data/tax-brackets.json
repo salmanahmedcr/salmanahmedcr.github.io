@@ -1,0 +1,14 @@
+{
+  "years": {
+    "2025": {
+      "source": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets",
+      "single": [[11925, 0.1], [48475, 0.12], [103350, 0.22], [197300, 0.24], [250525, 0.32], [626350, 0.35], ["Infinity", 0.37]],
+      "joint": [[23850, 0.1], [96950, 0.12], [206700, 0.22], [394600, 0.24], [501050, 0.32], [751600, 0.35], ["Infinity", 0.37]]
+    },
+    "2026": {
+      "source": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "single": [[12400, 0.1], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], ["Infinity", 0.37]],
+      "joint": [[24800, 0.1], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], ["Infinity", 0.37]]
+    }
+  }
+}

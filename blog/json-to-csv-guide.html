@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en"><head><script src="/theme-init.js"></script>
+<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Convert JSON to CSV: Steps, Examples and Tips | Wattcrunch</title>
+    <meta name="description" content="JSON and CSV are the two most common data formats. Convert between them cleanly and avoid the common traps.">
+    
+    <link rel="canonical" href="https://wattcrunch.tech/blog/json-to-csv-guide.html">
+
+    <link rel="stylesheet" href="../styles.css">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://wattcrunch.tech/blog/json-to-csv-guide.html">
+    <meta property="og:title" content="Convert JSON to CSV: Steps, Examples and Tips | Wattcrunch">
+    <meta property="og:description" content="JSON and CSV are the two most common data formats. Convert between them cleanly and avoid the common traps.">
+    <meta property="og:image" content="https://wattcrunch.tech/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://wattcrunch.tech/og-image.png">
+  <meta name="theme-color" content="#087f8c">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="twitter:title" content="Convert JSON to CSV: Steps, Examples and Tips | Wattcrunch">
+  <meta name="twitter:description" content="JSON and CSV are the two most common data formats. Convert between them cleanly and avoid the common traps.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Convert JSON to CSV (and Back) - A Developer Quick Guide - Wattcrunch","description":"JSON and CSV are the two most common data formats. Convert between them cleanly and avoid the common traps.","url":"https://wattcrunch.tech/blog/json-to-csv-guide.html","author":{"@type":"Organization","name":"Wattcrunch Editorial Team","url":"https://wattcrunch.tech/about.html"},"publisher":{"@type":"Organization","name":"Wattcrunch","url":"https://wattcrunch.tech/","logo":{"@type":"ImageObject","url":"https://wattcrunch.tech/logo-512.png","width":512,"height":512}},"dateModified":"2026-08-27"}</script>
+
+
+
+<link rel="stylesheet" href="/design-system.css?v=refresh2"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 96x96 256x256"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><meta name="robots" content="noindex, follow"></head>
+  <body><a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="https://wattcrunch.tech/" aria-label="Wattcrunch home">
+        <span class="brand-mark" aria-hidden="true"><img src="/favicon.svg?v=original2" width="32" height="32" alt="" decoding="async"></span>
+        <span>Wattcrunch</span>
+      </a>
+
+
+    <nav class="nav dropdown-nav" aria-label="Main navigation"><a href="/all-tools.html">Tools</a><details class="tool-menu"><summary>Categories</summary><div class="tool-menu-panel"><a href="/image-tools.html">Image tools</a><a href="/pdf-tools.html">PDF tools</a><a href="/developer-tools.html">Developer tools</a><a href="/text-tools.html">Text tools</a><a href="/calculators.html">Calculators</a><a href="/document-converter.html">File converters</a><a href="/audio-video-converter.html">Audio and video</a><a href="/fun-tools.html">Fun tools</a></div></details><a href="/guides/image-compression-guide.html">Guides</a></nav><div class="header-actions"><details class="language-switcher" data-language-switcher=""><summary aria-label="Language" title="Language"><span data-ui-icon="language" aria-hidden="true"></span><span class="language-label">Language</span></summary><nav aria-label="Language"><a lang="en" hreflang="en" href="/languages/">English</a><a lang="pt-BR" hreflang="pt-BR" href="/pt-br/">Português (Brasil)</a><a lang="id" hreflang="id" href="/id/">Bahasa Indonesia</a><a lang="es" hreflang="es" href="/es/">Español</a><a lang="vi" hreflang="vi" href="/vi/">Tiếng Việt</a><a lang="tr" hreflang="tr" href="/tr/">Türkçe</a><a lang="fr" hreflang="fr" href="/fr/">Français</a></nav></details><button type="button" class="icon-button" data-open-command="" title="Search tools" aria-label="Search tools"><span data-ui-icon="search" aria-hidden="true"></span></button><details class="theme-picker"><summary class="icon-button" aria-label="Choose appearance" title="Choose appearance"><span data-ui-icon="sun" aria-hidden="true"></span></summary><div class="theme-options" role="group" aria-label="Appearance"><button type="button" data-theme-value="light" aria-pressed="false"><span data-ui-icon="sun" aria-hidden="true"></span>Light</button><button type="button" data-theme-value="dark" aria-pressed="false"><span data-ui-icon="moon" aria-hidden="true"></span>Dark</button><button type="button" data-theme-value="system" aria-pressed="false"><span data-ui-icon="monitor" aria-hidden="true"></span>System</button></div></details></div><button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></header>
+    <main id="main-content">
+      <section class="hero" style="min-height:auto;padding-bottom:0;">
+        <div class="hero-copy" style="max-width:780px;">
+          <p class="eyebrow">Data Tools</p>
+          <h1 style="font-size:clamp(28px,4vw,52px);margin-bottom:12px;">How to Convert JSON to CSV (and Back) - A Developer Quick Guide</h1>
+          <p class="muted" style="font-size:14px;">6 min read · Data Conversion · June 2025</p>
+        </div>
+      </section>
+      <section class="section" style="padding-top:32px;">
+        <article style="max-width:780px;margin:0 auto;line-height:1.75;font-size:16px;color:var(--ink);">
+          <p>JSON and CSV serve different masters. JSON is for APIs and nested data structures. CSV is for spreadsheets, databases, and anything that needs to live in a table. Knowing when and how to convert between them is a core developer skill.</p>
+<h2>When to use JSON</h2>
+<ul>
+  <li>API responses and requests</li>
+  <li>Config files</li>
+  <li>Nested data (objects inside objects)</li>
+  <li>Data that varies in structure between records</li>
+</ul>
+<h2>When to use CSV</h2>
+<ul>
+  <li>Spreadsheets (Excel, Google Sheets)</li>
+  <li>Database imports</li>
+  <li>Reporting and analytics tools</li>
+  <li>Any data that is naturally tabular (same fields in every row)</li>
+</ul>
+<h2>The key challenge: nested JSON</h2>
+<p>CSV is flat - every row has the same columns. JSON can be deeply nested. When you convert, you have to decide what to do with nested objects:</p>
+<ul>
+  <li><strong>Flatten</strong> - <code>user.address.city</code> becomes a column called <code>user_address_city</code>. Works well for shallow nesting.</li>
+  <li><strong>Stringify</strong> - the nested object is serialised as a JSON string in the cell. Good for deep nesting you do not need to query.</li>
+</ul>
+<h2>How to convert JSON to CSV on Wattcrunch</h2>
+<ol>
+  <li>Open <a href="../tools/json-to-csv.html" style="color:var(--teal);font-weight:700;">JSON to CSV</a>.</li>
+  <li>Paste your JSON or upload a .json file.</li>
+  <li>Click <strong>Convert</strong> - Wattcrunch flattens one level of nesting automatically.</li>
+  <li>Download the CSV or copy the result.</li>
+</ol>
+<h2>Converting CSV back to JSON</h2>
+<p>Use <a href="../tools/csv-to-json.html" style="color:var(--teal);font-weight:700;">CSV to JSON</a>. The first row is treated as the header (field names). Each subsequent row becomes an object in the JSON array.</p>
+<h2>Common traps</h2>
+<ul>
+  <li><strong>Commas inside values</strong> - must be wrapped in double quotes in CSV. Wattcrunch handles this automatically.</li>
+  <li><strong>Encoding</strong> - always save CSV as UTF-8 to avoid character corruption in Excel.</li>
+  <li><strong>Numbers stored as strings</strong> - if your JSON has "count": "42" (string, not number), the CSV will carry that through. Check your types.</li>
+</ul>
+        </article>
+      </section>
+    </main>
+    <div class="section" style="background:var(--paper);border-top:1px solid var(--line);padding:32px clamp(18px,4vw,54px);">
+      <p class="eyebrow">Data Tools</p>
+      <p style="margin:0 0 16px;font-size:18px;font-weight:800;color:var(--ink);">Try it now - free in your browser</p>
+      <a class="button primary" href="../tools/json-to-csv.html">Convert JSON to CSV →</a>
+      <a href="../blog.html" style="display:inline-block;margin-left:20px;font-weight:700;color:var(--teal);">← Back to Blog</a>
+    </div>
+    <aside data-formatnest-display-ad="" aria-label="Advertisement" style="margin:24px auto;max-width:1100px;min-height:280px;width:100%;box-sizing:border-box;overflow:hidden"><p style="text-align:center;font-size:12px;color:inherit;opacity:.7">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9874890219325525" data-ad-slot="9624827626" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(window.adsbygoogle=window.adsbygoogle||[]).push({});</script></aside><footer class="footer">
+      <span>Wattcrunch</span>
+      <span>Fast file conversion, image editing, and everyday exchangers.</span>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="../blog.html">Blog</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    <a href="https://wattcrunch.tech/all-tools.html">All tools directory</a></footer><aside data-formatnest-related-ad="" aria-label="Advertisement" style="margin:24px auto;max-width:1100px;min-height:280px;width:100%;box-sizing:border-box;overflow:hidden"><p style="text-align:center;font-size:12px;color:inherit;opacity:.7">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed" data-ad-client="ca-pub-9874890219325525" data-ad-slot="6796493468"></ins><script>(window.adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>
+<script src="../site-ui.js"></script>
+
+<script type="module" src="/product-ui.mjs?v=refresh2"></script></body></html>
